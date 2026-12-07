@@ -1,6 +1,6 @@
-# Kabarga RMK Config
+# Kabarga Mini RMK Config
 
-This is a configuration repository for the Kabarga keyboard using the RMK firmware.
+This is a configuration repository for the Kabarga Mini keyboard using the RMK firmware.
 
 | Branch             | Keyboard                              |
 | ------------------ | ------------------------------------- |
@@ -8,8 +8,8 @@ This is a configuration repository for the Kabarga keyboard using the RMK firmwa
 | `MINI`             | Kabarga Mini (36 keys)                |
 | `MINI-for-a110test` | Kabarga Mini with the a110test keymap |
 
-> ⚠️ The matrix pins match the **regular** Kabarga, the same as the `kabarga` branch of the
-> [ZMK config](https://github.com/Shade30/zmk-kabarga). Kabarga CE has different row pins.
+> ⚠️ This branch is for **Kabarga Mini**. The matrix pins are the same as in the `kabarga_MINI` branch of the
+> [ZMK config](https://github.com/Shade30/zmk-kabarga).
 
 ## Building
 
@@ -42,15 +42,15 @@ The keymap can be changed on the fly in **Vial**.
 
 ## Vial Unlock Combo
 
-To unlock layout editing in **Vial**, press the two outermost keys of the top left row simultaneously
-(matrix positions `[0, 0]` and `[0, 5]`).
+To unlock layout editing in **Vial**, press the `Q` and `T` keys simultaneously
+(matrix positions `[0, 0]` and `[0, 4]`).
 
 ## Bluetooth Controls
 
 Five Bluetooth profiles are available. The controls are on the `ADJ` layer:
 
 - bottom left row, `Z`–`B` positions: switch to profile 0–4 (`BT0`–`BT4` / `User0`–`User4`)
-- `Ctrl`/`` ` `` and `G` positions, or the `Z` + `X` positions combo: clear current profile bonding (`Clear BT` / `User7`)
+- `G` position, or the `Z` + `X` positions combo: clear current profile bonding (`Clear BT` / `User7`)
 - `W` position: toggle output mode between USB and Bluetooth (`Switch Output` / `User8`)
 
 Holding a profile key for 5 seconds clears that profile and starts pairing.
@@ -64,7 +64,7 @@ Holding a profile key for 5 seconds clears that profile and starts pairing.
 | ----------------------------------------------- | ----------------------------------------------------------------------- |
 | Combos are bound to key positions               | Combos are bound to key actions, so they are listed per layer           |
 | Status LED animations (battery, profile, USB)   | LEDs show Num Lock, Caps Lock, Scroll Lock and charging / low battery   |
-| `&check_bat`, `&soft_off`, `&ext_power EP_OFF`  | Not available, the keys are empty                                       |
+| `&check_bat`, `&soft_off`                       | Not available, the keys are empty                                       |
 | `&studio_unlock`                                | Replaced by the Vial unlock combo                                       |
 | Mouse speed and acceleration tuning             | RMK defaults                                                            |
 
